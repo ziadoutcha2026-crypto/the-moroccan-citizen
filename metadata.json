@@ -1,0 +1,8 @@
+{
+  "name": "The Moroccan Citizen: Ziad – Road to Glory",
+  "description": "An atmospheric 2D hand-drawn Metroidvania inspired by Maghrebi legends, following Ziad across interconnected nocturnal regions to confront the Crimson Governor, the Faux Président, and Road to Glory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
